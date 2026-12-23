@@ -1,56 +1,24 @@
-<h1 align="center">Hey, I'm Bhavishya Singla 👋</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&center=true&vCenter=true&width=500&lines=Connecting.+Creating.+Impacting." alt="Typing Animation" />
+  <a href="https://bhavishyasingla.com"><img src="header.png" alt="I build things with AI and show you how" width="100%"></a>
 </p>
 
----
+Hi, I'm Bhavishya. I build real products with AI, then share how I made them in simple words.
 
-### 🙋‍♂️ About Me
+### What I've built
 
-- I explore how technology is shaping our world and turn those insights into stories, resources, and community-driven learning experiences.
+- **[LinkedInRank](https://linkedinrank.com)**: scores your LinkedIn profile and helps you fix the weak parts.
+- **[Rank Kiwi](https://rankkiwi.com)**: a free Chrome extension that shows which of a creator's Reels, Shorts and videos did best.
+- **[Ring Ping](https://ringping.space)**: a free reminder app that rings your phone like a real call.
+- **[My website](https://bhavishyasingla.com)**: my projects, articles and [a 3D room you can explore](https://bhavishyasingla.com/room).
 
-- **Gold Microsoft Student Ambassador**
-  - Work at the intersection of AI, youth engagement, and emerging technologies  
-  - Led hands-on sessions and collaborated on community initiatives  
-  - Contribute to programs that help students understand and adapt to rapid technological shifts  
+### Try these in your browser
 
-- **Author of Two eBooks**
-  - *Mad Over Marketing for Real* — a practical take on marketing fundamentals  
-  - *Control + Alt + AI* — a guide to exploring and creating with the coolest AI tools of 2025  
+- **[Tripwire](https://tripwire-shield.web.app)**: checks if a job offer looks fake, and reads your message on your own computer. [Code](https://github.com/bhavishyasingla1/tripwire)
+- **[Air Puzzle](https://bhavishyasingla1.github.io/Air-Puzzle/)**: a sliding puzzle of your own face that you solve with your hands in the air. [Code](https://github.com/bhavishyasingla1/Air-Puzzle)
+- **[Hand-controlled particles](https://bhavishyasingla1.github.io/particle-system/)**: move thousands of 3D particles with your hands. [Code](https://github.com/bhavishyasingla1/particle-system)
 
-- I create content that breaks down complex tech trends—not as an expert, but as a curious, reflective learner exploring how people react to the future being built around us.
+### Find me
 
-- **Podcast Host — Mindscape Expansion**
-  - Conversations on tech, creativity, and personal growth  
-  - Featured students, founders, and educators  
-  - Reached thousands of listeners and sparked meaningful discussions across communities  
+[Website](https://bhavishyasingla.com) | [AI This Week newsletter](https://www.linkedin.com/newsletters/ai-this-week-7353859555715436544/) | [LinkedIn](https://www.linkedin.com/in/bhavishyasingla1/) | [YouTube](https://www.youtube.com/@bhavishyasingla1) | [Instagram](https://www.instagram.com/bhavishyasingla1/) | [X](https://x.com/Bhavishyas_1)
 
-- **Institution’s Innovation Council (IIC) Contributor**
-  - Help build a culture of experimentation, collaboration, and student-led innovation  
-  - Support initiatives that empower students to explore and apply new ideas  
-
-- **Core Belief**
-  - When people understand technology, they can shape it—rather than just react to it.
-
-- Currently exploring opportunities, fellowships, and global platforms focused on:
-  - AI  
-  - Digital transformation  
-  - Youth empowerment  
-  - Future of creativity  
-
-- Open to connecting with individuals and organisations aligned with these interests.
-
-
----
-
-### 🌐 Let’s Connect
-
-- 🔗 **Portfolio:** [hibhavishya.in](https://hibhavishya.in)  
-- 💼 **LinkedIn:** [linkedin.com/in/bhavishyasingla1](https://www.linkedin.com/in/bhavishyasingla1/)  
-- 📷 **Instagram:** [@bhavishyasingla1](https://www.instagram.com/bhavishyasingla1/)  
-- 🎙️ **Podcast:** [Mindscape Expansion on YouTube](https://www.youtube.com/playlist?list=PLVogbS8J0CbXxuB_LufFhUtIs4iMJapOG)
-
----
-
-Thanks for stopping by! Let's create something awesome ✨
+Also: Gold Microsoft Student Ambassador, author of two eBooks and host of the [Mindscape Expansion podcast](https://www.youtube.com/playlist?list=PLVogbS8J0CbXxuB_LufFhUtIs4iMJapOG).
