@@ -13,9 +13,13 @@ Hi, I'm Bhavishya. I build real products with AI, then share how I made them in 
 
 ### Try these in your browser
 
-- **[Tripwire](https://tripwire-shield.web.app)**: checks if a job offer looks fake, and reads your message on your own computer. [Code](https://github.com/bhavishyasingla1/tripwire)
-- **[Air Puzzle](https://bhavishyasingla1.github.io/Air-Puzzle/)**: a sliding puzzle of your own face that you solve with your hands in the air. [Code](https://github.com/bhavishyasingla1/Air-Puzzle)
+- **[Tripwire](https://tripwire-shield.web.app)**: Flags suspicious job offers and shows what data goes to the cloud. [Code](https://github.com/bhavishyasingla1/tripwire)
+- **[Air Puzzle](https://bhavishyasingla1.github.io/Air-Puzzle/)**: Pinch and swap tiles to rebuild a webcam photo. [Code](https://github.com/bhavishyasingla1/Air-Puzzle)
 - **[Hand-controlled particles](https://bhavishyasingla1.github.io/particle-system/)**: move thousands of 3D particles with your hands. [Code](https://github.com/bhavishyasingla1/particle-system)
+
+### Open source
+
+[Oh My Zsh #14410](https://github.com/ohmyzsh/ohmyzsh/pull/14410) · I fixed the `kcgetns` example by quoting its JSONPath argument so Zsh passes the square brackets to `kubectl` without interpreting them as a filename pattern.
 
 ### Find me
 
